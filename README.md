@@ -104,3 +104,5 @@ Testene bruger altid det simulerede svar og kalder aldrig den rigtige Mistral AP
 Samlingen blev kørt med Newman mod den lokale Waitress-server i offline-tilstand. Skærmbilledet viser rapporten fra denne kørsel. Gentag den med serveren startet og kommandoen `npx newman run PythonCorp.postman_collection.json`.
 
 ![Postman-samlingens 11 forespørgsler og 22 kontroller](docs/postman-test.png)
+
+[Se alle 11 forespørgsler med svar i Postman](docs/postman/).
