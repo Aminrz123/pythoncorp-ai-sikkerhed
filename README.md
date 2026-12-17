@@ -1,5 +1,7 @@
 # PythonCorp | Øvelsesværktøj til AI-sikkerhed
 
+Udviklet af **Zakaria El Rrami** og **Amin Mohammed Ayan** i fællesskab.
+
 Værktøjet er til undervisere og studerende, som vil sammenligne inputvalidering, beskedroller og svarfiltrering i samme lokale API. Offline får hele holdet de samme resultater.
 
 Dette projekt er et eksamensprojekt i Flask, Pydantic og Mistral AI, der demonstrerer **Prompt Injection** sårbarheder og deres forebyggelse i Python REST API'er.
